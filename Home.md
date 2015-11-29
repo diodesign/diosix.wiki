@@ -8,7 +8,8 @@ Herein lies the documentation for the diosix project. This will grow as the code
 * `platform` – home of the hardware-specific source code.
   * `x86` – the hardware-specific code for the 64-bit x86 port of diosix.
     * `asm/multiboot_head.s` – defines the MultiBoot 2 header, used by the GRUB boot loader to start the kernel.
-    * `asm/start.s` – low-level code that performs preflight checks and initializes the system's memory management before starting the higher-level kernel proper.
+    * `asm/start32.s` – low-level 32-bit code that performs preflight checks and initializes the system's memory management before jumping to `start64`.
+    * `asm/start64.s` – low-level code running in 64-bit long mode that continues to bring up the system.
     * `grub.cfg` – the boot loader's configuration file for this kernel.
     * `linker.ld` – the linker script for gluing this kernel together.
     * `makefile` – the makefile for building and booting the kernel.

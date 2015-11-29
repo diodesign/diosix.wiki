@@ -21,7 +21,7 @@ _<= edx = pointer to end of string._
 
 Display the given string to the screen from the leftmost side of the current line position. Text will wrap around to the line below if more than 80 characters are written. After reaching the NULL terminator, a newline will be automatically inserted, meaning the next output string will start on the line below on the leftmost side.
 
-### early_boot_err
+### boot_early_error
 
 _=> edx = pointer to NULL-terminated error message_
 

@@ -1,8 +1,8 @@
 # x86 platform's internal API 
 
-## asm/start.s
+## asm/start32.s
 
-This assembly-level source file defines a number of functions that can be reused while bringing up the system. The video output is achieved using an 80 x 25 character text-mode display, ie: [VGA mode 3](http://wiki.osdev.org/Text_UI). The screen is mapped in at 0xb8000 in physical memory, and each character uses two bytes: the first byte defines the foreground and background color of the character, and the second byte holds the ASCII code.
+This assembly-level source file defines a number of functions that can be reused while bringing up the system in 32-bit mode. The video output is achieved using an 80 x 25 character text-mode display, ie: [VGA mode 3](http://wiki.osdev.org/Text_UI). The screen is mapped in at 0xb8000 in physical memory, and each character uses two bytes: the first byte defines the foreground and background color of the character, and the second byte holds the ASCII code.
 
 Text can be written to the screen line by line via `boot_video_writeln`.
 

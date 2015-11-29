@@ -16,7 +16,9 @@ Herein lies the documentation for the diosix project. This will grow as the code
 
 ### Internal APIs
 
-[x86 platform](https://github.com/diodesign/diosix/wiki/x86-platform's-internal-API)
+Each of the platform ports can define their own internal API. These will probably be tweaked, improved and rewritten over time.
+
+* [x86 platform](https://github.com/diodesign/diosix/wiki/x86-platform's-internal-API)
 
 ### External API
 

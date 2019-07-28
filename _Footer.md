@@ -1,1 +1,1 @@
-[Project home](https://diosix.org)
+[Wiki home](https://github.com/diodesign/diosix/wiki) | [GitHub repo](https://github.com/diodesign/diosix) | [Website](https://diosix.org)
